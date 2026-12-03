@@ -1,0 +1,6 @@
+numpy
+numba
+scipy
+pillow
+matplotlib
+streamlit
